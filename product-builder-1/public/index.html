@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Health Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .drag-drop-area {
+            border: 2px dashed #3B82F6;
+            background-color: #EFF6FF;
+        }
+    </style>
+</head>
+<body class="bg-white font-sans">
+    <header class="bg-blue-600 text-white">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold">PetGenius</a>
+            <div>
+                <button class="px-4 py-2 text-sm">English</button>
+                <span class="text-gray-400">/</span>
+                <button class="px-4 py-2 text-sm">한국어</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-20 text-center">
+        <h1 class="text-5xl font-extrabold text-gray-900 mb-4">Unlock Your Pet's Genetic Secrets</h1>
+        <p class="text-lg text-gray-600 mb-12">Upload a photo of your pet and get instant health insights.</p>
+
+        <div class="drag-drop-area w-full max-w-2xl mx-auto p-16 rounded-lg text-center cursor-pointer">
+            <p class="text-gray-500">Drag & Drop your pet's photo here</p>
+            <p class="text-gray-400 text-sm my-2">or</p>
+            <button class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600">Browse Files</button>
+        </div>
+
+        <div class="mt-8">
+            <button class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-blue-700 transition duration-300">
+                지금 분석하기
+            </button>
+        </div>
+
+        <div class="mt-8">
+            <a href="#" class="text-blue-600 hover:underline">Log In</a>
+            <span class="mx-2 text-gray-400">|</span>
+            <a href="#" class="bg-transparent text-blue-600 font-semibold py-2 px-4 border border-blue-500 rounded hover:bg-blue-500 hover:text-white transition duration-300">
+                Sign Up
+            </a>
+        </div>
+    </main>
+
+    <section class="bg-gray-50 py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Premium Reports</h2>
+            <div class="flex flex-wrap -mx-4">
+                <div class="w-full md:w-1/2 px-4 mb-8">
+                    <div class="bg-white rounded-lg shadow-lg p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Obesity Analysis</h3>
+                        <p class="text-gray-600 mb-6">In-depth analysis of your pet's weight and recommendations for a healthier lifestyle.</p>
+                        <p class="text-4xl font-extrabold text-blue-600 mb-6">$19.99</p>
+                        <button class="w-full bg-blue-600 text-white font-bold py-3 rounded-md hover:bg-blue-700 transition duration-300">Get Report</button>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 px-4 mb-8">
+                    <div class="bg-white rounded-lg shadow-lg p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Genetic Disease Forecast</h3>
+                        <p class="text-gray-600 mb-6">Predict potential genetic diseases your pet may be susceptible to, based on its breed.</p>
+                        <p class="text-4xl font-extrabold text-blue-600 mb-6">$29.99</p>
+                        <button class="w-full bg-blue-600 text-white font-bold py-3 rounded-md hover:bg-blue-700 transition duration-300">Get Forecast</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-blue-800 text-white py-6">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2024 PetGenius. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
