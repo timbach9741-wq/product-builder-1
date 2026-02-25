@@ -1,0 +1,13 @@
+{
+  "projects": {},
+  "targets": {
+    "product-builder-1": {
+      "hosting": {
+        "project-dog-1-51759630": [
+          "project-dog-1-51759630"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

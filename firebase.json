@@ -1,0 +1,21 @@
+{
+  "hosting": [
+    {
+      "target": "project-dog-1-51759630",
+      "public": "public",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ]
+    }
+  ],
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "supportEmail": "timbach9741@gmail.com",
+        "oAuthBrandDisplayName": "Pet-AI"
+      }
+    }
+  }
+}
